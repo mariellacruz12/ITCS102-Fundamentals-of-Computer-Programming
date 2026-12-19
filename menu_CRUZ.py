@@ -1,0 +1,1311 @@
+#Interactive Menu Finals Project
+import os
+
+def show_menu():
+    print("==========================================")
+    print("PYTHON FUNDAMENTALS - INTERACTIVE MENU PROGRAM")
+    print("=====================================")
+    print("1. Print Statements")
+    print("2. Variables")
+    print("3. Operators")
+    print("4. Conditionals")
+    print("5. Loops")
+    print("6. Lists")
+    print("7. Functions")
+    print("8. Exit")
+    print("==========================================")
+
+def main_menu():
+    # runs once
+    os.system("cls")
+    name = input("Welcome to Python Fundamentals Menu! First of all, what's your name? ").strip()
+    print(f"\nA pleasure to have you here, {name}!")
+    input("\nPress Enter to continue to the menu...")
+
+    while True:
+        os.system("cls")
+        show_menu()
+        option = input("Enter your selected option (1-8): ")
+
+        if option == "1":
+            print_statements_program()
+        elif option == "2":
+            variables_program()
+        elif option == "3":
+            operators_program()
+        elif option == "4":
+            conditionals_program()
+        elif option == "5":
+            loops_program()
+        elif option == "6":
+            lists_program()
+        elif option == "7":
+            functions_program()
+        elif option == "8":
+            print("Thank you for using the Interactive Menu Final Project!")
+            break
+
+#Menus
+
+def print_statements_menu():
+    print("\n=======PRINT STATEMENTS MENU========")
+    print("1. Printing Statements")
+    print("2. Escape Sequences")
+    print("3. Printing With Variables")
+    print("4. Printing Multiple Lines")
+    print("5. Back To Main Menu")
+    print()
+
+def variables_menu():
+    print("\n=======VARIABLES MENU========")
+    print("1. What is variables?")
+    print("2. Strings")
+    print("3. Integers")
+    print("4. Float")
+    print("5. Boolean")
+    print("6. Back To Main Menu")
+    print()
+
+def operators_menu():
+    print("\n=======OPERATORS MENU========")
+    print("1. Arithmetic Operators")
+    print("2. Relational Operators")
+    print("3. Assignment Operators")
+    print("4. Back To Main Menu")
+    print()
+
+def conditionals_menu():
+    print("\n=======CONDITIONALS MENU========")
+    print("1. What is conditionals?")
+    print("2. The If Statement")
+    print("3. Basic If-Else Statement")
+    print("4. Elif Statement")
+    print("5. If-Elif-Else Statement")
+    print("6. Back To Main Menu")
+    print()
+
+def loops_menu():
+    print("\n=======LOOPS MENU========")
+    print("1. For Loop")
+    print("2. While Loop")
+    print("3. Break Statement")
+    print("4. Continue Statement")
+    print("5. Back To Main Menu")
+    print()
+
+def lists_menu():
+    print("\n=======LISTS MENU========")
+    print("1. Creating Lists")
+    print("2. Accessing List Elements")
+    print("3. Modifying Lists")
+    print("4. Slicing Lists")
+    print("5. Back To Main Menu")
+    print()
+
+def functions_menu():
+    print("\n=======FUNCTIONS MENU========")
+    print("1. Defining Functions")
+    print("2. Parameters and Arguments")
+    print("3. The Return Statements")
+    print("4. Back To Main Menu")
+    print()
+
+#print statements program
+
+def print_statements_program():
+    while True:
+        os.system("cls")
+        print_statements_menu()
+        option = input("Enter your selected option (1-4): ")
+        os.system("cls")
+
+        if option == "1":
+            print("|||Print Statement|||")
+            print("------------------------------")
+            print("Type print(), then put your message inside the quotes.")
+            print("\nExample:")
+            print('\nprint("Hello, World!")')
+            print("\nOutput: Hello, World!")
+            print("\n------------------------------")
+            print("\nHere's the other example:")
+            print('\nprint("My name is Paul!")')
+            print("\nOutput: My name is Paul!")
+            print("\n------------------------------")
+            print("\nWhat if we use numbers to print statements?")
+            print("\nIt's the same as using words to print statements, \nbut we will be using numbers instead.")
+            print("Here's how...")
+            print('\nEx. 1')
+            print('\nprint("10")')
+            print("\nOutput: 10")
+            print("\n------------------------------")
+            print('\nEx. 2')
+            print('\nprint("5 + 5")')
+            print("\nOutput: 10")
+            print("\n------------------------------")
+            print("\nOf course, this can be done using other operations \nlike substraction, multiplication and division.")
+            print('\nExample using subtraction:')
+            print('\nprint("5 - 5")')
+            print("\nOutput: 0")
+            print("\n------------------------------")
+            print('\nExample using multiplication:')
+            print('\nprint("15 * 5')
+            print("\nOutput: 5")
+            print("\n------------------------------")
+            print('\nExample using division:')
+            print('\nprint("50 / 10")')
+            print("\nOutput: 5.0")
+
+        elif option == "2":
+            print("|||Print with Variables|||")
+            print("------------------------------")
+            print("An escape sequence is a backslash followed by a character, used inside a string to \nrepresent something that's hard to type or would otherwise break the string.")
+            print("\nEscape Sequences:")
+            print("\\n - new line")
+            print("\\t - tab space")
+            print("\\r - carriage return / deprecated (obselete)")
+            print("\\b - backspace")
+            print("\\ - insert slash")
+            print('\\" - insert double quotation')
+            print("\nAn example using escape sequences in string:")
+            print('phrase = "\\t\\t\\t\\t\\t\\tHi, I am Ella. \\n\\t\\t\\t\\t\\tI like Oikawa and \\n\\t\\t\\t\\t\\t\\"Scaramouche.\\""')
+            print("print(phrase)")
+            print("\nOutput:")
+            print("						Hi, I'm Ella. ")
+            print("					I like Oikawa and ")
+            print('					"Scaramouche."')
+            
+        elif option == "3":
+            print("|||Print with Variables|||")
+            print("------------------------------")
+            print("First, we should be able to know what's a variables in python.")
+            print("\nPrinting variables means using print() to show the value stored inside a variable, \ninstead of typing the value directly.")
+            print("\nIn a very short definition, a variable is a name that holds a value:")
+            print("\nFor printing variables, \nlet's look at the example below.")
+            print("\nExample:")
+            print('\nname = "Kyryll Chudomirovich Flins"')
+            print('print("Hello,", name)')
+            print("\nOutput: \nHello, Kyryll Chudomirovich Flins")
+            print("\nTo better understand how variables works in python, \nyou can search it up later choosing the Variables Menu.")
+
+        elif option == "4":
+            print("|||Print Multiple Lines|||")
+            print("------------------------------")
+            print('\nprint("Roses are red,')
+            print("The sky is blue,")
+            print('I am learning Python")')
+            print("Output: \nSyntaxError: unterminated string literal (detected at line 1)")
+            print("\nPrinting multiple lines doesn't work like this, in order for us to succesfully print multiple lines \nputting the words you want to print inside three quotation marks will make it print in multiples lines.")
+            print("\nHere's how to do it:")
+            print('\nprint("""My name is Ella,')
+            print("BSIT 1B student,")
+            print('and I am learning Python""")')
+            print("\nOutput: \nMy name is Ella, \nBSIT 1B student, \nand I am learning Python")
+            print("\n------------------------------")
+            print("\nAnother example:")
+            print('\nprint("""Throughout heaven and earth,')
+            print("I alone am the honored one.")
+            print('-Satoru Gojo""")')
+            print("\nOutput: \nThroughout heaven and earth, \nI alone am the honored one. \n-Satoru Gojo")
+
+        elif option == "5":
+            break
+
+        else:
+            print("You can choose from 1-5 ONLY!!")
+
+        input("\nPress Enter to continue...")
+
+#variables program
+
+def variables_program():
+    while True:
+        os.system("cls")
+        variables_menu()
+        option = input("Enter your selected option (1-6): ")
+        os.system("cls")
+
+        if option == "1":
+            print("|||\t\tWhat is Variables?\t\t|||")
+            print("------------------------------")
+            print("In Python, a variable is a named container (or label) used to store \ndata values in memory so you can reuse or change them later in your code.")
+            print("\nYou create a variable by giving it a name and assigning a value to it using the equals sign (=):")
+            print("\nExample:")
+            print("player_name = Aether")
+            print("level = AR60")
+
+        elif option == "2":
+            print("|||\t\tStrings\t\t|||")
+            print("------------------------------")
+            print("A string is a text. You create one by giving a name a value wrapped in quotes:")
+            print("\nExample:")
+            print('\nname = "Aether"')
+            print("print(name)")
+            print("\nOutput: \nAether")
+            print("\n------------------------------")
+            print("Another Example:")
+            print('\nusername = "123ikawlangsapatna"')
+            print('password = "mahalparinkita"')
+            print('\nprint("My username is", username)')
+            print('print("My password is", password)')
+            print("\nOutput: \nMy username is 123ikawlangsapatna")
+            print("My password is mahalparinkita")
+            print("\nInstead of typing what you want to print again and again, \nstring variables let you make it easier by only typing the string")
+            
+        elif option == "3":
+            print("|||\t\tIntegers\t\t|||")
+            print("------------------------------")
+            print("An integer variable is a variable that stores a whole number (no decimal point). \nUnlike in strings, you won't need the value wrapped in quotes.")
+            print("\nExample:")
+            print("\nage = 22")
+            print("h8 = 164")
+            print("w8 = 60")
+            print("bday = 12")
+            print('\nprint("My age is", age)')
+            print('print("My height is", h8)')
+            print('print("My weight is", w8)')
+            print('print("My birthdate is", bday)')
+            print("\nOutput: \nMy age is 22 \nMy height is 164 \nMy weight is 60 \nMy birthdate is 12")
+
+        elif option == "4":
+            print("|||\t\tFloat\t\t|||")
+            print("------------------------------")
+            print("A float is a number with a decimal point.")
+            print("\nExample:")
+            print("\ntemp = 35.6")
+            print("speed = 12.8")
+            print("pi = 3.14159")
+            print("\nprint(temp)")
+            print("print(speed)")
+            print("print(pi)")
+            print("\nOutput: \n35.6 \n12.8 \n3.14159")
+
+        elif option == "5":
+            print("|||\t\tBoolean\t\t|||")
+            print("------------------------------")
+            print("A boolean (type bool) is a value that is either True or False. \nIt's used for yes/no decisions in your program.")
+            print("True and False must be capitalized and not wrapped in quotes. With quotes, they become strings:")
+            print("\na = True      # bool")
+            print('b = "True"    # str')
+            print("\nExample:")
+            print('\nisHungry = True')
+            print("isThief = False")
+            print('\nprint("Is Jeorge hungry?", isHungry)')
+            print('print("Is Mae the thief?", isThief)')
+            print("\nOutput: \nTrue \nFalse")
+            print("\nComparison:")
+            print("\nage = 22")
+            print("\nprint(age > 18)")
+            print("print(age < 18)")
+            print("print(age == 22)")
+            print("\nOutput: \nTrue \nFalse \nTrue")
+
+        elif option == "6":
+            break
+
+        else:
+            print("You can choose from 1-6 ONLY!!")
+
+        input("\nPress Enter to continue...")
+
+#operators program
+
+def operators_program():
+    while True:
+        os.system("cls")
+        operators_menu()
+        option = input("Enter your selected option (1-4): ")
+        os.system("cls")
+
+        if option == "1":
+            print("|||\t\tArithmetic Operators\t\t|||")
+            print("------------------------------")
+            print("\nWhat is Arithmetic?")
+            print("Arithmetic is the branch of mathematics that deals with numbers and basic calculations—mainly addition, \nsubtraction, multiplication, and division. In a broader sense, it also covers \nexponents, roots, logarithms, fractions, decimals, and percentages.")
+            print("\nBut in Python, the arithmetic operators we are gonna use is the \naddition, subtraction, multiplication, division, modulus and exponent.")
+            print("\nExample:")
+            print("\na = 20")
+            print("b = 8")
+            print("print(a + b)")
+            print("print(a - b)")
+            print("print(a * b)")
+            print("print(a / b)")
+            print("print(a % b)")
+            print("print(a ** b)")
+            print("\nOutput: \n28 \n12 \n160 \n2.5 \n4 \n25600000000")
+            print("\n------------------------------")
+            print("\nHere's an interactive example:")
+            print("(you can type any number you want)")
+                        
+            a = int(input("\nChoose a number--> "))       #this is an interactive code
+            b = int(input("Choose a number--> "))
+                        
+            print(a + b)
+            print(a - b)
+            print(a * b)
+            print(a / b)
+            print(a % b)
+            print(a ** b)
+
+            input("\nPress Enter to continue...")
+
+            print("\n------------------------------")
+            print("\nOr we can also do it like this in a form of string:")
+            print("Example:")
+            print("\na = 20")
+            print("b = 8")
+            print("sum = a + b")
+            print("diff = a - b")
+            print("multiply = a * b")
+            print("divide = a / b")
+            print("modulus = a % b")
+            print("dividend = a ** b")
+            print('\nprint("The sum of ",a," and", b," is",sum) \nprint("The difference of ",a," and", b," is",diff) \nprint("The product of ",a," and", b," is",multiply) \nprint("The dividend of ",a," and", b," is",divide) \nprint("The modulus of ",a," and", b," is",modulus) \nprint("The exponent of ",a," and", b," is",exponent)')
+            print("\nOutput:")
+            print("The sum of  20  and 8  is 28")
+            print("The difference of  20  and 8  is 12")
+            print("The product of  20  and 8  is 160")
+            print("The dividend of  20  and 8  is 2.5")
+            print("The modulus of  20  and 8  is 4")
+            print("The exponent of  20  and 8  is 25600000000")
+
+        elif option == "2":
+            print("|||\t\tRelational Operators\t\t|||")
+            print("------------------------------")
+            print("Relational operators (also called comparison operators) \ncompare two values and give back a boolean: True or False.")
+            print("== equal, \n!= not equal, \n> greater than, \n< less than")
+            print("\nExample:")
+            print("\nx = 20")
+            print("y = 40")
+            print("print(x == y)")
+            print("print(x != y)")
+            print("print(x > y)")
+            print("print(x < y)")
+            print("\nOutput:\n\nFalse\nTrue\nFalse\nTrue")
+            print("\n------------------------------")
+            print("\nHere's an interactive example:")
+            print("(you can type any number you want)")
+
+            x = input("\nChoose a number--> ")      #this is an interactive code
+            y = input("Choose a number--> ")
+
+            print(x==y)
+            print(x!=y)
+            print(x>y)
+            print(x<y)
+
+        elif option == "3":
+            print("|||\t\tAssignment Operators\t\t|||")
+            print("------------------------------")
+            print("\nWhat is Assignment Operators?")
+            print("Assignment operators in Python store values in variables and \nupdate them using shorthand math or bitwise operations.")
+            print("\nExample:")
+            print("total = 7")
+            print('\ny = eval(input("enter any number --> "))')
+            print("total += y")
+            print('\nz = eval(input("enter any number --> "))')
+            print("total += z")
+            print('\nb = eval(input("enter any number --> "))')
+            print("total += b")
+            print('\nr = eval(input("enter any number --> "))')
+            print("total += r")
+            print('\nt = eval(input("enter any number --> "))')
+            print("total -= t")
+            print('\na = eval(input("enter any number --> "))')
+            print("total -= a")
+            print('\nf = eval(input("enter any number --> "))')
+            print("total -= f")
+            print('\ng = eval(input("enter any number --> "))')
+            print("total *= g")
+            print('\nl = eval(input("enter any number --> "))')
+            print("total *= l")
+            print('\nm = eval(input("enter any number --> "))')
+            print("total /= m")
+            print('\nprint("Current Total is --> ", total)')
+            print("\n------------------------------")
+            print("\nHere's an interactive example:")
+            print("(you can type any number you want 10x to know the results)")
+
+            total = 7  #this is an interactive code
+
+            y = eval(input("enter any number --> "))
+            total += y
+
+            z = eval(input("enter any number --> "))
+            total += z
+
+            b = eval(input("enter any number --> "))
+            total += b
+
+            r = eval(input("enter any number --> "))
+            total += r
+
+            t = eval(input("enter any number --> "))
+            total -= t
+
+            a = eval(input("enter any number --> "))
+            total -= a
+
+            f = eval(input("enter any number --> "))
+            total -= f
+
+            g = eval(input("enter any number --> "))
+            total *= g
+
+            l = eval(input("enter any number --> "))
+            total *= l
+
+            m = eval(input("enter any number --> "))
+            total /= m
+
+            print("Current Total is --> ", total)
+
+            input("\nPress Enter to continue...")
+            print("\n------------------------------")
+            print("Assignment operators can be also used in string (text)")
+            print('\nhobbies = ""')
+            print('\nh = input("What are your hobbies ? ---> ")')
+            print('hobbies += h + ", "')
+            print('\nh = input("What else ? ---> ")')
+            print('hobbies += h + ", "')
+            print('\nh = input("What else ? ---> ")')
+            print('hobbies += h + ", "')
+            print('\nh = input("What else ? ---> ")')
+            print('hobbies += h + ", "')
+            print('\nh = input("What else ? ---> ")')
+            print('hobbies += h + ". "')
+            print('\nprint("My hobbies are {", hobbies ,"}")')
+            print("\nHere's an interactive example:")
+            print("(you can type any hobbies you want 5x to know the results)")
+
+            hobbies = ""        #this is an interactive code
+
+            h = input("What are your hobbies ? ---> ")
+            hobbies += h + ", "
+
+            h = input("What else ? ---> ")
+            hobbies += h + ", "
+
+            h = input("What else ? ---> ")
+            hobbies += h + ", "
+
+            h = input("What else ? ---> ")
+            hobbies += h + ", "
+
+            h = input("What else ? ---> ")
+            hobbies += h + ". "
+
+            print("My hobbies are {", hobbies ,"}")
+
+        elif option == "4":
+            break
+
+        else:
+            print("You can choose from 1-4 ONLY!!")
+
+        input("\nPress Enter to continue...")
+
+#conditionals program
+
+def conditionals_program():
+    while True:
+        os.system("cls")
+        conditionals_menu()
+        option = input("Enter your selected option (1-6): ")
+        os.system("cls")
+
+        if option == "1":
+            print("|||What are Conditionals?|||")
+            print("------------------------------")
+            print("\nConditionals let your program make decisions.")
+            print("A block of code only runs when its condition is True.")
+            print("\nPython has three keywords for this: if, elif, else.")
+            print("\nExample:")
+            print("\nage = 20")
+            print("if age >= 18:")
+            print('    print("You are an adult")')
+            print("\nOutput:")
+            print("You are an adult")
+
+        elif option == "2":
+            print("|||The if Statement|||")
+            print("------------------------------")
+            print("\nif condition:")
+            print("    code that runs when the condition is True")
+            print("\nRemember the colon (:) and the indentation.")
+            print("\n------------------------------")
+            print("\nHere's an interactive example:")
+            age = int(input("\nEnter your age--> "))
+            if age >= 18:
+                print("You are an adult")
+            print("(If nothing showed above, the condition was False.)")
+
+        elif option == "3":
+            print("|||Basic If-Else Statement|||")
+            print("------------------------------")
+            print("\nelse runs when the if condition is False.")
+            print("\nExample:")
+            print("\nif age >= 18:")
+            print('    print("Adult")')
+            print("else:")
+            print('    print("Minor")')
+            print("\n------------------------------")
+            print("\nHere's an interactive example:")
+            age = int(input("\nEnter your age--> "))
+            if age >= 18:
+                print("Adult")
+            else:
+                print("Minor")
+
+            input("\nPress Enter to continue...")
+
+            print("\n------------------------------")
+            print("\nYou can also create a username and \npassword type of program using if-else statement.")
+            print("Here's how:")
+            print('\nusername = "oopsoops"')
+            print('password = "ayoko_na"')
+            print('u = input("Input USERNAME ---> ")')
+            print('p = input("Input PASSWORD ---> ")')
+
+            print("\nif u == username or p == password :")
+            print('        print("username and password correct")')
+
+            print("\nelse:")
+            print('        print("access denied")')
+            print("\n------------------------------")
+            print("\nLet's try using the inputs above to test it.")
+
+            username = "oopsoops"
+            password = "ayoko_na"
+
+            u = input("Input USERNAME ---> ")
+            p = input("Input PASSWORD ---> ")
+
+            if u == username or p == password :
+                print("username and password correct")
+
+            else:
+                print("access denied")
+
+        elif option == "4":
+            print("|||Elif Statement|||")
+            print("------------------------------")
+            print('\nelif (short for "else if") lets you check several conditions in order. \nPython tests them top to bottom and runs only the first block that is True.')
+            print("# elif: only ONE block runs")
+            print("\nx = 67")
+            print("\nif x > 6:")
+            print('     print("greater than 6")')
+            print("\nelif x > 7:")
+            print('     print("greater than 7")')
+
+            input("\nPress Enter to continue...")
+
+            print("\n------------------------------")
+            print("\nHow to make all the elif runs if we include multiple elif?")
+            print("Here's how:")
+            print('\nage = int(input("Please input your age --->"))')
+
+            print("\nif age >= 0 and age <= 5 :")
+            print('    print("That age is considered as INFANT")')
+
+            print("\nelif age >= 6 and age <= 12 :")
+            print('    print("That age is considered as a KID")')
+
+            print("\nelif age >= 13 and age <= 15 :")
+            print('    print("That age is considered as a PRE TEEN")')
+
+            print("\nelif age >= 16 and age <= 19 :")
+            print('    print("That age is considered as a TEENAGER")')
+
+            print("\nelif age >= 20 and age <= 21 :")
+            print('    print("That age is considered as a EARLY ADULTHOOD")')
+
+            print("\nelif age >= 22 and age <= 25 :")
+            print('    print("AGE INVALID")')
+
+            input("\nPress Enter to continue...")
+
+            print("\n------------------------------")
+            print("\nHere's an interactive example:")
+
+            while True:
+                age = int(input("Please input your age --->"))
+
+                if age >= 0 and age <= 5 :
+                    print("That age is considered as INFANT")
+
+                elif age >= 6 and age <= 12 :
+                    print("That age is considered as a KID")
+
+                elif age >= 13 and age <= 15 :
+                    print("That age is considered as a PRE TEEN")
+
+                elif age >= 16 and age <= 19 :
+                    print("That age is considered as a TEENAGER")
+
+                elif age >= 20 and age <= 21 :
+                    print("That age is considered as a EARLY ADULTHOOD")
+
+                elif age >= 22 and age <= 25 :
+                    print("AGE INVALID")
+
+                again = input("\nDo you want to try another age? (y/n) ---> ").lower()
+
+                if again == "n":
+                    break    # leaves the age loop
+        
+        elif option == "5":
+            print("|||If - Elif - Else Statement|||")
+            print("------------------------------")
+            print("\nelif lets you check more than two possibilities.")
+            print("Python checks top to bottom and runs only the FIRST True block.")
+            print("\nExample:")
+            print("\nif score >= 90:")
+            print('    print("A")')
+            print("elif score >= 80:")
+            print('    print("B")')
+            print("elif score >= 70:")
+            print('    print("C")')
+            print("else:")
+            print('    print("F")')
+            print("\n------------------------------")
+            print("\nAnother example of if-elif-else using the code_challenge3.")
+            print("\n#Global Freight Calculator")
+            print("#inputs")
+            print('\nsender = input("Please Input Your Name:")')
+            print('type_of_item = input("Type Item Name:")')
+            print('isFragile = input("Is the item Fragile? (T/F) : ")')
+            print('isRush = input("Is the item Rush? (T/F) : ")')
+            print('weight = float(input("Enter Weight in kg : "))')
+            print('distance = float(input("Enter Distance in km : "))')
+            print('is_express = input("Is the shipment via Express? (T/F) : ")')
+            print('is_international = input("Is the shipment via International? (T/F) : ")')
+            print("\n#Base Cost")
+            print("\nbase_cost = (weight * 2.50) + (distance * 0.15)	")
+            print("\n#Pricing Tiers")
+            print("\nif not is_express or not is_international : ")
+            print("    total = 0.00")
+            print("\nelif is_express and is_international :")
+            print("    total = (base_cost * 1.40 ) + 50")
+            print("\nelif is_express or (is_international and weight > 20 ) : ")
+            print("    total = (base_cost * 1.20) + 25")
+            print("\nelif weight > 30 or distance > 1000 :")
+            print("    total = base_cost + 30")
+            print("\nelse :")
+            print("    total = base_cost")
+            print('\nprint("========== SHIPPING COST ==========")')
+            print('print("Sender:", sender)')
+            print('print("TOTAL COST: $", total)')
+
+        elif option == "6":
+            break
+
+        else:
+            print("You can choose from 1-6 ONLY!!")
+
+        input("\nPress Enter to continue...")
+
+#loops program
+
+from getpass import getpass
+def loops_program():
+    while True:
+        os.system("cls")
+        loops_menu()
+        option = input("Enter your selected option (1-5): ")
+        os.system("cls")
+
+        if option == "1":
+            print("|||For Loop|||")
+            print("------------------------------")
+            print("A for loop repeats a block of code once for each item in a sequence, \nsuch as a list, a string, a range of numbers, or a dictionary.")
+            print("\nExample:")
+            print("\nfor x in range(1000000000000000000):")
+            print('    print(x, "- Hello World")')
+            print("\nfor y in range(1000000000000000000, 0, -1):")
+            print('    print(y)')
+            print("\nRunning the outputs here of the example will be very very very loooooong \nso we will create another sane example.")
+            print("\nfor i in range(1, 6):")
+            print("     print(i)")
+            print("\nOutput:")
+            for i in range(1, 6):
+                print(i)
+
+            input("\nPress Enter to continue...")
+
+            print("\n------------------------------")
+            print("\nAnother example of for loop using the activity15:")
+            print("\nfor x in range(1, 6, 1):")
+            print("    for y in range(1, 67, 1):")
+            print('    print(y, end= " ")')
+            print("print()")
+            print("\nOutput:")
+            for x in range(1, 6, 1):
+                 for y in range(1, 67, 1):
+                    print(y, end= " ")
+            print()
+
+            input("\nPress Enter to continue...")
+
+            print("\n------------------------------")
+            print("\nHow about we use the loop to create a half triangle? Here's how:")
+            print("\nfor x in range(1, 20):")
+            print("    for y in range(1, x + 1):")
+            print('        print("*", end=" ")')
+            print("    print()")
+            print("\nOutput:")
+            for x in range(1, 20):
+                for y in range(1, x + 1):
+                    print("*", end=" ")
+                print()
+
+            input("\nPress Enter to continue...")
+
+            print("\n------------------------------")
+            print("\nAnother example of half triangle using loop:")
+
+            print("for x in range(8, 1, -1):")
+            print("    for y in range(1, x):")
+            print('        print("*", end=" ")')
+            print("    print()")
+            
+            print("print()")
+            
+            print('print("==========================")')
+            
+            print("print()")
+            
+            print("for j in range(1, 8):")
+            print("    for g in range(1, j+1):")
+            print('        print(j, end=" ")')
+            print("    print()")
+            print("\nOutput:")
+            for x in range(8, 1, -1):
+                for y in range(1, x):
+                    print("*", end=" ")
+                print()
+
+            print()
+
+            print("==========================")
+
+            print()
+
+            for j in range(1, 8):
+                for g in range(1, j+1):
+                    print(j, end=" ")
+                print()
+
+            input("\nPress Enter to continue...")
+            
+            print("\n------------------------------")
+            print("\nUsing for loop to create X shape:")
+            print("\nfor x in range(5):")
+            print("    for y in range(5):")
+            print("        if x + y == 4 or x==y:")
+            print('            print("*", end="")')
+            print("        else:")
+            print('            print(" ", end="")')
+            print("    print()")
+            print("\nOutput:")
+            for x in range(5):
+                for y in range(5):
+                    if x + y == 4 or x==y:
+                        print("*", end="")
+                    else:
+                        print(" ", end="")
+                print()
+
+            input("\nPress Enter to continue...")
+                        
+            print("\n------------------------------")
+            print("\nHere's another sets of example using for loop:")
+            print("\nEx.1")
+            print("\nnum = 1")
+            print("for x in range (5):")
+            print("    for y in range (x + 1):")
+            print('        print(num, end=")')
+            print("        num = num + 1")
+            print("    print()")
+            print("\nOutput:")
+            num = 1
+            for x in range (5):
+                for y in range (x + 1):
+                    print(num, end=" ")
+                    num = num + 1
+                print()
+
+            input("\nPress Enter to continue...")
+                                    
+            print("\n------------------------------")
+            print("\nEx.2") #diamond
+            print("\nn=4")
+            print("for i in range(0,n):")
+            print("    for j in range(0,n-i-1):")
+            print('        print(end=" ")')
+            print("    for j in range(0,i+1):")
+            print('        print("* ",end="")')
+            print("    print()")
+            print("\nfor x in range(n-1,0,-1):")
+            print("    for y in range(n,x,-1):")
+            print('        print(end=" ")')
+            print("    for y in range (0,x):")
+            print('        print("* ",end="")')
+            print("    print()")
+            print("\nOutput:")
+            n=4
+            for i in range(0,n):
+                for j in range(0,n-i-1):
+                    print(end=" ")
+                for j in range(0,i+1):
+                    print("* ",end="")
+                print()
+
+            for x in range(n-1,0,-1):
+                for y in range(n,x,-1):
+                    print(end=" ")
+                for y in range (0,x):
+                    print("* ",end="")
+                print()
+
+            input("\nPress Enter to continue...")
+                                    
+            print("\n------------------------------")
+            print("\nEx.3")
+            print("\nfor x in range (7):")
+            print("    for y in range (1,14):")
+            print("        if x + y == 7 or y - x == 7 or x == 6:")
+            print('            print("*",end="")')
+            print("        else:")
+            print('            print(" ",end="")')
+            print("    print()")
+            print("\nfor x in range (5):")
+            print("    for y in range (5):")
+            print("        if x + y == 4 or x == 0 or x == 4:")
+            print('            print("*",end="")')
+            print("        else:")
+            print('            print(" ",end="")')
+            print("    print()")
+            print("\nOutput:")
+            for x in range (7):
+                for y in range (1,14):
+                    if x + y == 7 or y - x == 7 or x == 6:
+                        print('*',end='')
+                    else:
+                        print(' ',end='')
+                print()
+            print()
+            print("===============================")
+            print()
+            for x in range (5):
+                for y in range (5):
+                    if x + y == 4 or x == 0 or x == 4:
+                        print('*',end='')
+                    else:
+                        print(' ',end='')
+                print()
+
+            input("\nPress Enter to continue...")
+                                                
+            print("\n------------------------------")
+            print("\nEx.4") #parallelogram
+            print("\nn=7")
+            print("r=4")
+
+            print("\nfor y in range(n):")
+            print("    for x in range(r):")
+            print("        if x+y==r-1 or (x==0 and y>=3):")
+            print('            print("*", end=" ")')
+            print("        elif (x==r-1 and y<=3) or (x+y==n-1 and y>=4):")
+            print('            print("*", end=" ")')
+            print("        else:")
+            print('            print(" ", end=" ")')
+            print("    print()")
+            print("\nOutput:")
+            n=7
+            r=4
+
+            for y in range(n):
+                for x in range(r):
+                    if x+y==r-1 or (x==0 and y>=3):
+                        print('*', end=' ')
+                    elif (x==r-1 and y<=3) or (x+y==n-1 and y>=4):
+                        print('*', end=' ')
+                    else:
+                        print(' ', end=' ')
+                print()
+
+            input("\nPress Enter to continue...")
+                                                            
+            print("\n------------------------------")
+            print("\nEx.5") #box
+            print("\nfor x in range (5):")
+            print("    for y in range (5):")
+            print("        if x == 0 or x == 4 or y == 0 or y == 4:")
+            print('            print("* ", end="")')
+            print("        else:")
+            print('            print(" ", end=" ")')
+            print("    print()")
+            print('\nsize=int(input("Enter the size of the box: "))')
+            print("\nfor x in range (size):")
+            print("    for y in range (size):")
+            print("        if x == 0 or x == size-1 or y == 0 or y == size-1:")
+            print('            print("* ", end="")')
+            print("        else:")
+            print('            print(" ", end=" ")')
+            print("    print()")
+            print("\nOutput:")
+            for x in range (5):
+                for y in range (5):
+                    if x == 0 or x == 4 or y == 0 or y == 4:
+                        print("* ", end="")
+                    else:
+                        print(" ", end=" ")
+                print()
+
+            print("======================")
+
+            size=int(input("Enter the size of the box: "))
+
+            for x in range (size):
+                for y in range (size):
+                    if x == 0 or x == size-1 or y == 0 or y == size-1:
+                        print("* ", end="")
+                    else:
+                        print(" ", end=" ")
+                print()
+        
+        elif option == "2":
+            print("|||While Loop|||")
+            print("------------------------------")
+            print("\nA while loop repeats a block of code as long as its condition is True. \nWhen the condition becomes False, the loop stops.")
+            print("\nExample:")
+            print("\ncount = 1")
+            print("while count <= 5:")
+            print('    print("watashi wa star")')
+            print("    count = count + 1")
+            print("\nOutput:\nwatashi wa star\nwatashi wa star\nwatashi wa star\nwatashi wa star\nwatashi wa star")
+
+            input("\nPress Enter to continue...")
+
+            print("\n------------------------------")
+            print("\nAnother example of while loop in making a username and password program (activity19):")
+            print("\nfrom getpass import getpass")
+            print("islogin=False")
+            print("loginAttempts=0")
+            print('\nusername="admin"')
+            print('password="dikonakaya"')
+            print("\nwhile islogin == False:")
+            print('    uname = input("Enter your username ---> ")')
+            print('    pword = getpass("Enter your password ---> ")')
+            print("\n    if uname == username and pword == password:")
+            print('        print("Login successful!")')
+            print('        print("Total Login Attempts: ", loginAttempts)')
+            print("        islogin = True")
+            print("    else:")
+            print('        print("Login failed! Please try again.")')
+            print("        loginAttempts += 1")
+            print("        islogin = False")
+            print("\nWhat does getpass do in your program? \nWhat it does: getpass() works like input(), but it hides what the user types. \nThat makes it useful for passwords.")
+            input("\nPress Enter to continue...")
+
+            print("\n------------------------------")
+
+        elif option == "3":
+            print("|||Break Statement|||")
+            print("------------------------------")
+            print("A break statement exits the loop immediately, \neven if the loop condition is still true.")
+            print("\nExample:")
+            print("\ncount = 1")
+            print("\nwhile count <= 10:")
+            print("    if count == 4:")
+            print("        break")
+            print("    print(count)")
+            print("    count += 1")
+            print('\nprint("Loop ended")')
+            print("\nOutput: \n1\n2\n3\nLoop Ended")
+
+
+            input("\nPress Enter to continue...")
+
+            print("\n------------------------------")
+            print("\nHere's an  example using boolean variable \nin while loop with break and using the activity18")
+            print("\nflood_control = True")
+            print("\nwhile flood_control == True:")
+            print('    ask = input("Do you want to continue? (yes/no) ----> ")')
+            print('    if ask.lower() == "yes":')
+            print('        print("Continuing the program...")')
+            print("        continue")
+            print("    else:")
+            print('        print("Exiting the program...")')
+            print("        break")
+
+        elif option == "4":
+            print("|||Continue Statement|||")
+            print("------------------------------")
+            print("A continue statement skips the rest of the current pass through the loop \nand jumps back to the condition check. Unlike break, the loop itself keeps going.")
+            print("\nExample:")
+            print("\ncount = 0")
+            print("\nwhile count < 5:")
+            print("    count += 1")
+            print("    if count == 3:")
+            print("        continue")
+            print("    print(count)")
+            print("\nOutput: \n1\n2\n3\n4\n5")
+
+            input("\nPress Enter to continue...")
+
+            print("\n------------------------------")
+            print("\nThis is another example of using continue in while loop:")
+            print("\nanime = []")
+            print("\nisContinue = True")
+            print("\nwhile isContinue == True:")
+            print('    ans=input("Do you know any anime?? (yes/no)").lower()')
+            print('\n    if ans == "yes":')
+            print('        title=input("What is the title of the anime --->")')
+            print("        anime.append(title)")
+            print('        ans=input("Do you wish to continue (yes/no)").lower()')
+            print('        if ans == "yes":')
+            print('            print("Continue")')
+            print("            continue")
+            print("    else:")
+            print("        print(anime)")
+            print("\nAs you choose to continue the code will run unless you choose to type no, \nthe program will print all of the anime you typed.")
+
+
+        elif option == "5":
+            break
+
+        else:
+            print("You can choose from 1-5 ONLY!!")
+
+        input("\nPress Enter to continue...")
+
+#lists program
+
+def lists_program():
+    while True:
+        os.system("cls")
+        lists_menu()
+        option = input("Enter your selected option (1-4): ")
+        os.system("cls")
+
+        if option == "1":
+            print("|||Creating Lists|||")
+            print("------------------------------")
+            print("A list is an ordered collection of items stored in one variable. \nLists are written with square brackets [], with items separated by commas.")
+            print("\nExample:")
+            print('\ncolor = ["red", "yellow", "blue"]')
+            print("print(fruits)")
+            print("\nOutput:\n\n['red', 'yellow', 'blue']")
+            print("\nAnother example:")
+            print("\nVenti=['Mondstadt',  'Anemo',  'Bow']")
+            print("\nprint(Venti)")
+            print("\nOutput: \n['Mondstadt',  'Anemo',  'Bow']")
+
+        elif option == "2":
+            print("|||Accessing Lists|||")
+            print("------------------------------")
+            print("Accessing a list means getting items out of it. You can do this by \nposition (index), with a loop, or by searching for a value.")
+            print("\nPositions start at 0, not 1.")
+            print("\nExample:")
+            print('\nfruits = ["apple", "banana", "mango"]')
+            print("print(fruits[1])")
+            print("print(fruits[0])")
+            print("print(fruits[0])")
+            print("\nOutput:\n\n['banana', 'apple', 'apple']")
+            print("\nAnother example:")
+            print("\nVenti=['Mondstadt',  'Anemo',  'Bow']")
+            print("\nprint(Venti[0])")
+            print("print(Venti[1])")
+            print("print(Venti[-1])")
+            print("\nOutput: \nMondstadt \nAnemo \nBow")
+
+        elif option == "3":
+            print("|||Modifying Lists|||")
+            print("------------------------------")
+            print("Modifying a list means changing, adding, or removing items after the list is created. \nLists are mutable, so they can be changed in place.")
+            print("\nExample:")
+            print('fruits = ["apple", "banana", "mango"]')
+            print('\nfruits[1] = "strawberry"')
+            print("print(fruits)")
+            print("\nOutput:\n\n['apple', 'strawberry', 'mango']")
+            print("\nAnother example:")
+            print("\nVenti=['Mondstadt',  'Anemo',  'Bow']")
+            print('\nVenti[1] = "A Bard"')
+            print("print(Venti)")
+            print("\nOutput: \n['Mondstadt',  'A Bard',  'Bow']")
+
+        elif option == "4":
+            print("|||Slicing Lists|||")
+            print("------------------------------")
+            print("Slicing takes a part of a list and gives you a new list. \nThe original list stays unchanged.")
+            print("\nExample:")
+            print("numbers = [10, 20, 30, 40, 50]")
+            print("print(numbers[1:4])")
+            print("print(numbers[:2])")
+            print("print(numbers[2:])")
+            print("\nOutput: \n[20, 30, 40] \n[10, 20] \n[30, 40, 50]")
+            print("\nAnother example:")
+            print("\nVenti=['Mondstadt', 'A Bard',  'Anemo',  'Bow']")
+            print("\nprint(Venti[2:4])")
+            print("\nOutput: \n['Anemo',  'Bow']")
+
+        elif option == "5":
+            break
+
+        else:
+            print("You can choose from 1-5 ONLY!!")
+
+        input("\nPress Enter to continue...")
+
+#functions program
+
+def functions_program():
+    while True:
+        os.system("cls")
+        functions_menu()
+        option = input("Enter your selected option (1-4): ")
+        os.system("cls")
+
+        if option == "1":
+            print("|||Defining Functions|||")
+            print("------------------------------")
+            print("\nA function is a named block of code that you write once \nand run whenever you need it.")
+            print("\nYou create it with def and run it by calling its name with ().")
+            print("\nExample:")
+            print("\ndef greet():")
+            print('    print("Hello! I am You")')
+            print('    print("Welcome to Python Fundamentals")')
+            print("\ngreet()")
+            print("greet()")
+            print("\nOutput:")
+            print("Hello! I am You")
+            print("Welcome to Python Fundamentals")
+            print("Hello! I am You")
+            print("Welcome to Python Fundamentals")
+        
+            input("\nPress Enter to continue...")
+                
+            print("\n------------------------------")
+            print("\nHere's an interactive example:")
+            times = int(input("\nHow many times should a greet() run?--> "))
+                
+            def greet():
+                print("Hello! I am You")
+                print("Welcome to Python Fundamentals")
+                
+            for i in range(times):
+                greet()
+                
+            print("\nRemember: defining a function does nothing until you call it.")
+
+        elif option == "2":
+            print("|||Parameters and Arguments|||")
+            print("------------------------------")
+            print("\nA parameter is a variable inside the parentheses of def.")
+            print("An argument is the actual value you pass when calling it.")
+            print("\nExample:")
+            print("\ndef greet(name):")
+            print('    print(f"Hello, {name}!")')
+            print('\ngreet("Maria")')
+            print('greet("Ella")')
+            print("\nOutput:")
+            print("Hello, Maria!")
+            print("Hello, Ella!")
+            
+            input("\nPress Enter to continue...")
+            
+            print("\n------------------------------")
+            print("\nA function can have many parameters:")
+            print("\ndef add(a, b):")
+            print("    print(a + b)")
+            print("\n------------------------------")
+            print("\nHere's an interactive example:")
+            
+            def add(a, b):
+                print(f"{a} + {b} = {a + b}")
+            
+            a = int(input("\nChoose a number--> "))
+            b = int(input("Choose a number--> "))
+            add(a, b)
+
+        elif option == "3":
+            print("|||The return Statement|||")
+            print("------------------------------")
+            print("The return statement sends a value back from a function to the \nplace where it was called, and it ends the function immediately.")
+            print("\nExample:")
+            print("\ndef add(a, b):")
+            print("    return a + b")
+            print("\nresult = add(5, 3)")
+            print("print(result * 10)")
+            print("\nOutput:")
+            print("80")
+            
+            input("\nPress Enter to continue...")
+            
+            print("\n------------------------------")
+            print("\nHere's an interactive example:")
+            
+            def square(number):
+                return number * number
+            
+            n = int(input("\nChoose a number--> "))
+            result = square(n)
+            print(f"The square of {n} is {result}")
+            print(f"And that result plus 1 is {result + 1}")
+
+            print("\nWe could use the result again because the function returned it.")
+
+        elif option == "4":
+            print("|||Functions with if / elif|||")
+            print("------------------------------")
+            print("\nFunctions can use conditionals and return the result.")
+            print("\nExample:")
+            print("\ndef grade(score):")
+            print("    if score >= 90:")
+            print('        return "A"')
+            print("    elif score >= 80:")
+            print('        return "B"')
+            print("    elif score >= 70:")
+            print('        return "C"')
+            print("    else:")
+            print('        return "F"')
+            
+            input("\nPress Enter to continue...")
+            
+            print("\n------------------------------")
+            print("\nHere's an interactive example:")
+            
+            def grade(score):
+                if score >= 90:
+                    return "A"
+                elif score >= 80:
+                    return "B"
+                elif score >= 70:
+                    return "C"
+                else:
+                    return "F"
+            
+            while True:
+                score = int(input("\nEnter a score (0-100)--> "))
+                print(f"Grade: {grade(score)}")
+            
+                while True:
+                    again = input("\nTry another score? (y/n)--> ").lower()
+                    if again == "y" or again == "n":
+                        break
+                    print("Please type only y or n.")
+            
+                if again == "n":
+                    break
+
+            
+        elif option == "5":
+            break
+
+        else:
+            print("PLEASE CHOOSE FROM 1-5 ONLY!!")
+
+        input("\nPress Enter to continue...")
+
+main_menu()
