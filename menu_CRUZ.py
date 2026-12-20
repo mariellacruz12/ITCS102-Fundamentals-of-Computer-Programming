@@ -577,7 +577,7 @@ def operators_program():
             break
 
         else:
-            print("You can choose from 1-4 ONLY!!")
+            print("You can choose from 1-5 ONLY!!")
 
         input("\nPress Enter to continue...")
 
@@ -1495,14 +1495,11 @@ def lists_program():
                 else:
                     print("Invalid choice, please type 1-4.")
 
-            else:
-                print("Invalid choice, please type 1-7.")
-
         elif option == "6":
             break
 
         else:
-            print("You can choose from 1-5 ONLY!!")
+            print("You can choose from 1-6 ONLY!!")
 
         input("\nPress Enter to continue...")
 
