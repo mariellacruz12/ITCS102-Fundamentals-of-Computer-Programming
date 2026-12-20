@@ -22,9 +22,9 @@ def main_menu():
     # runs once
     os.system("cls")
     name = input("Welcome to Python Fundamentals Menu! First of all, what's your name? ---> ").strip()
-    print("\n══════════════════════════════════════════")
-    print(f"\nA pleasure to have you here traveler from afar, {name}!")
-    print("\n══════════════════════════════════════════")
+    print("\n════════════════════════════════════════════════════════════════════════════════════")
+    print(f"\n          A pleasure to have you here traveler from afar, {name}!")
+    print("\n════════════════════════════════════════════════════════════════════════════════════")
     input("\nPress Enter to continue to the menu...")
 
     while True:
